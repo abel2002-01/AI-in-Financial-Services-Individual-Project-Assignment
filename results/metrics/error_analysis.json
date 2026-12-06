@@ -1,0 +1,84 @@
+{
+  "overlap": [
+    {
+      "period": "steps 35-42",
+      "n": "914",
+      "both": "570 (62%)",
+      "gbm": "221 (24%)",
+      "gnn": "2 (0%)",
+      "neither": "121 (13%)"
+    },
+    {
+      "period": "steps 43-49",
+      "n": "169",
+      "both": "1 (1%)",
+      "gbm": "2 (1%)",
+      "gnn": "0 (0%)",
+      "neither": "166 (98%)"
+    },
+    {
+      "period": "all test steps",
+      "n": "1,083",
+      "both": "571 (53%)",
+      "gbm": "223 (21%)",
+      "gnn": "2 (0%)",
+      "neither": "287 (27%)"
+    }
+  ],
+  "profiles": [
+    {
+      "model": "LightGBM (AF+G)",
+      "group": "caught illicit (TP)",
+      "n": "794",
+      "deg": "1",
+      "deg1": "65%",
+      "nb_ill": "32%",
+      "late": "0%"
+    },
+    {
+      "model": "LightGBM (AF+G)",
+      "group": "missed illicit (FN)",
+      "n": "289",
+      "deg": "1",
+      "deg1": "59%",
+      "nb_ill": "47%",
+      "late": "57%"
+    },
+    {
+      "model": "LightGBM (AF+G)",
+      "group": "false alarm (FP)",
+      "n": "38",
+      "deg": "2",
+      "deg1": "39%",
+      "nb_ill": "5%",
+      "late": "55%"
+    },
+    {
+      "model": "GraphSAGE (AF)",
+      "group": "caught illicit (TP)",
+      "n": "573",
+      "deg": "1",
+      "deg1": "61%",
+      "nb_ill": "34%",
+      "late": "0%"
+    },
+    {
+      "model": "GraphSAGE (AF)",
+      "group": "missed illicit (FN)",
+      "n": "510",
+      "deg": "1",
+      "deg1": "65%",
+      "nb_ill": "41%",
+      "late": "33%"
+    },
+    {
+      "model": "GraphSAGE (AF)",
+      "group": "false alarm (FP)",
+      "n": "151",
+      "deg": "2",
+      "deg1": "22%",
+      "nb_ill": "0%",
+      "late": "34%"
+    }
+  ]
+}

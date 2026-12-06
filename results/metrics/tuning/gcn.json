@@ -1,0 +1,46 @@
+{
+  "arch": "gcn",
+  "best": {
+    "dropout": 0.2,
+    "hidden": 64,
+    "lr": 0.01
+  },
+  "trials": [
+    {
+      "hp": {
+        "dropout": 0.2,
+        "hidden": 64,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.857958902660399,
+      "best_epoch": 120
+    },
+    {
+      "hp": {
+        "dropout": 0.2,
+        "hidden": 128,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.8411988697507463,
+      "best_epoch": 145
+    },
+    {
+      "hp": {
+        "dropout": 0.5,
+        "hidden": 64,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.8357269586617777,
+      "best_epoch": 145
+    },
+    {
+      "hp": {
+        "dropout": 0.5,
+        "hidden": 128,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.8393326430621912,
+      "best_epoch": 120
+    }
+  ]
+}

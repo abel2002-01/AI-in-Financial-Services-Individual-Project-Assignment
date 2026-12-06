@@ -1,0 +1,23 @@
+[
+  {
+    "strategy": "static: trained once on steps 1-34",
+    "f1": "0.829",
+    "pr_auc": "0.812",
+    "f1_pre": "0.919",
+    "f1_post": "0.031"
+  },
+  {
+    "strategy": "retrain every step, labels 5 steps late",
+    "f1": "0.825",
+    "pr_auc": "0.826",
+    "f1_pre": "0.908",
+    "f1_post": "0.033"
+  },
+  {
+    "strategy": "retrain every step, labels immediate",
+    "f1": "0.841",
+    "pr_auc": "0.908",
+    "f1_pre": "0.921",
+    "f1_post": "0.098"
+  }
+]

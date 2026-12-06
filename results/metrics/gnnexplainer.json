@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "tx": 96929263,
+      "t": 40,
+      "p": "1.00",
+      "p_alone": "0.56",
+      "n_sub": 5,
+      "mix": "2 illicit / 1 licit / 1 unknown",
+      "nb": "licit",
+      "features": "agg_55, agg_19, local_52",
+      "figure": "figures/gnnexplainer_tx96929263.png"
+    },
+    {
+      "tx": 72004593,
+      "t": 42,
+      "p": "0.99",
+      "p_alone": "0.86",
+      "n_sub": 54,
+      "mix": "48 illicit / 1 licit / 4 unknown",
+      "nb": "unknown",
+      "features": "agg_43, agg_65, agg_45",
+      "figure": "figures/gnnexplainer_tx72004593.png"
+    },
+    {
+      "tx": 69756172,
+      "t": 35,
+      "p": "0.93",
+      "p_alone": "0.80",
+      "n_sub": 15,
+      "mix": "10 illicit / 0 licit / 4 unknown",
+      "nb": "unknown",
+      "features": "agg_43, local_54, agg_46",
+      "figure": "figures/gnnexplainer_tx69756172.png"
+    }
+  ],
+  "mean_abs_change_without_neighbours_illicit": 0.1371777057647705,
+  "share_decisions_flipped_without_neighbours_labeled": 0.020515896820635874
+}

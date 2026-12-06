@@ -1,0 +1,46 @@
+{
+  "arch": "sage",
+  "best": {
+    "dropout": 0.2,
+    "hidden": 128,
+    "lr": 0.01
+  },
+  "trials": [
+    {
+      "hp": {
+        "dropout": 0.2,
+        "hidden": 64,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.9538947421097209,
+      "best_epoch": 120
+    },
+    {
+      "hp": {
+        "dropout": 0.2,
+        "hidden": 128,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.9551168235222879,
+      "best_epoch": 150
+    },
+    {
+      "hp": {
+        "dropout": 0.5,
+        "hidden": 64,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.9447771662478539,
+      "best_epoch": 100
+    },
+    {
+      "hp": {
+        "dropout": 0.5,
+        "hidden": 128,
+        "lr": 0.01
+      },
+      "val_pr_auc": 0.9542164254074845,
+      "best_epoch": 85
+    }
+  ]
+}

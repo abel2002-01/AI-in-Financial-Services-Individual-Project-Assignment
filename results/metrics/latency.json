@@ -1,0 +1,20 @@
+[
+  {
+    "what": "graph features G for one time step (5,507 tx)",
+    "batch": "58.2",
+    "per_tx": "0.0106",
+    "one": "-"
+  },
+  {
+    "what": "LightGBM (AF+G) scoring",
+    "batch": "42.5",
+    "per_tx": "0.0077",
+    "one": "0.13"
+  },
+  {
+    "what": "GraphSAGE scoring (full-step graph / 2-hop subgraph)",
+    "batch": "5.6",
+    "per_tx": "0.0010",
+    "one": "0.85"
+  }
+]

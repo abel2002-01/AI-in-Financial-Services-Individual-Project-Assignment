@@ -1,0 +1,42 @@
+[
+  {
+    "model": "GraphSAGE (AF)",
+    "weighting": "class weights none (1 : 1)",
+    "f1": "0.589 \u00b1 0.033",
+    "f1_half": "0.598 \u00b1 0.042",
+    "pr_auc": "0.617 \u00b1 0.025",
+    "f1_mean": 0.5886563562042141
+  },
+  {
+    "model": "GraphSAGE (AF)",
+    "weighting": "class weights 0.3 : 0.7 (main)",
+    "f1": "0.585 \u00b1 0.038",
+    "f1_half": "0.587 \u00b1 0.034",
+    "pr_auc": "0.608 \u00b1 0.031",
+    "f1_mean": 0.5850533766544722
+  },
+  {
+    "model": "GraphSAGE (AF)",
+    "weighting": "class weights balanced (0.552 : 5.319)",
+    "f1": "0.580 \u00b1 0.019",
+    "f1_half": "0.561 \u00b1 0.018",
+    "pr_auc": "0.559 \u00b1 0.037",
+    "f1_mean": 0.5799555518122378
+  },
+  {
+    "model": "LightGBM (AF+G)",
+    "weighting": "scale_pos_weight 1.0 (main, tuned)",
+    "f1": "0.829 \u00b1 0.001",
+    "f1_half": "0.832",
+    "pr_auc": "0.810 \u00b1 0.003",
+    "f1_mean": 0.8290036849973897
+  },
+  {
+    "model": "LightGBM (AF+G)",
+    "weighting": "scale_pos_weight 9.64",
+    "f1": "0.823 \u00b1 0.012",
+    "f1_half": "0.831 \u00b1 0.002",
+    "pr_auc": "0.806 \u00b1 0.002",
+    "f1_mean": 0.82253942092913
+  }
+]

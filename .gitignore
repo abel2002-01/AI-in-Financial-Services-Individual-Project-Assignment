@@ -1,0 +1,21 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data is downloaded by `python main.py download` (not redistributed here)
+data/
+
+# smoke-test output and run logs
+results_quick/
+logs/
+
+# trained models: keep only the two used by the demo / RAI step
+results/models/*
+!results/models/lgbm_AFG__s0.txt
+!results/models/sage_AF__s0__final.pt
+!results/models/sage_AF__s0__select.pt
+
+# Word lock files
+report/~$*

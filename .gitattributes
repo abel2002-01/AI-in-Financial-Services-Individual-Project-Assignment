@@ -1,0 +1,2 @@
+# Keep the saved LightGBM model byte-identical on every OS (no line-ending conversion).
+results/models/*.txt -text

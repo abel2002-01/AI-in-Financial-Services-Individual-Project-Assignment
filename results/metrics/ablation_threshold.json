@@ -1,0 +1,44 @@
+[
+  {
+    "model": "Logistic regression (AF)",
+    "thr": "0.962",
+    "f1_tuned": "0.406 \u00b1 0.000",
+    "f1_half": "0.331",
+    "gain": "+0.075"
+  },
+  {
+    "model": "Random forest (AF)",
+    "thr": "0.251",
+    "f1_tuned": "0.750 \u00b1 0.023",
+    "f1_half": "0.817 \u00b1 0.003",
+    "gain": "-0.067"
+  },
+  {
+    "model": "LightGBM (AF+G), graph-features GBM",
+    "thr": "0.207",
+    "f1_tuned": "0.826 \u00b1 0.004",
+    "f1_half": "0.832 \u00b1 0.001",
+    "gain": "-0.006"
+  },
+  {
+    "model": "MLP (AF), no graph",
+    "thr": "0.304",
+    "f1_tuned": "0.570 \u00b1 0.012",
+    "f1_half": "0.577 \u00b1 0.024",
+    "gain": "-0.007"
+  },
+  {
+    "model": "GCN (AF)",
+    "thr": "0.441",
+    "f1_tuned": "0.549 \u00b1 0.108",
+    "f1_half": "0.536 \u00b1 0.096",
+    "gain": "+0.012"
+  },
+  {
+    "model": "GraphSAGE (AF)",
+    "thr": "0.609",
+    "f1_tuned": "0.603 \u00b1 0.045",
+    "f1_half": "0.605 \u00b1 0.042",
+    "gain": "-0.001"
+  }
+]

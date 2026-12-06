@@ -1,0 +1,166 @@
+{
+  "groups": [
+    {
+      "group": "local (93)",
+      "n": 93,
+      "share": "48.4%"
+    },
+    {
+      "group": "aggregated one-hop (72, from dataset)",
+      "n": 72,
+      "share": "20.7%"
+    },
+    {
+      "group": "graph structure (ours)",
+      "n": 6,
+      "share": "0.4%"
+    },
+    {
+      "group": "neighbour means (ours)",
+      "n": 279,
+      "share": "30.5%"
+    }
+  ],
+  "top": [
+    {
+      "rank": 1,
+      "feature": "local_53",
+      "group": "local (93)",
+      "value": "0.688"
+    },
+    {
+      "rank": 2,
+      "feature": "local_55",
+      "group": "local (93)",
+      "value": "0.431"
+    },
+    {
+      "rank": 3,
+      "feature": "local_61",
+      "group": "local (93)",
+      "value": "0.378"
+    },
+    {
+      "rank": 4,
+      "feature": "local_59",
+      "group": "local (93)",
+      "value": "0.314"
+    },
+    {
+      "rank": 5,
+      "feature": "agg_68",
+      "group": "aggregated one-hop (72, from dataset)",
+      "value": "0.307"
+    },
+    {
+      "rank": 6,
+      "feature": "local_58",
+      "group": "local (93)",
+      "value": "0.295"
+    },
+    {
+      "rank": 7,
+      "feature": "local_3",
+      "group": "local (93)",
+      "value": "0.288"
+    },
+    {
+      "rank": 8,
+      "feature": "local_47",
+      "group": "local (93)",
+      "value": "0.273"
+    },
+    {
+      "rank": 9,
+      "feature": "local_67",
+      "group": "local (93)",
+      "value": "0.259"
+    },
+    {
+      "rank": 10,
+      "feature": "agg_32",
+      "group": "aggregated one-hop (72, from dataset)",
+      "value": "0.258"
+    },
+    {
+      "rank": 11,
+      "feature": "local_65",
+      "group": "local (93)",
+      "value": "0.255"
+    },
+    {
+      "rank": 12,
+      "feature": "local_5",
+      "group": "local (93)",
+      "value": "0.247"
+    },
+    {
+      "rank": 13,
+      "feature": "agg_70",
+      "group": "aggregated one-hop (72, from dataset)",
+      "value": "0.241"
+    },
+    {
+      "rank": 14,
+      "feature": "local_2",
+      "group": "local (93)",
+      "value": "0.226"
+    },
+    {
+      "rank": 15,
+      "feature": "local_90",
+      "group": "local (93)",
+      "value": "0.224"
+    }
+  ],
+  "cases": [
+    {
+      "case": "true alert",
+      "tx": 70335036,
+      "t": 35,
+      "y": "illicit",
+      "score": "1.000",
+      "reasons": "local_53=-0.49 (+2.61); local_55=-0.47 (+1.45); local_2=-0.13 (+1.18)"
+    },
+    {
+      "case": "true alert",
+      "tx": 70361272,
+      "t": 35,
+      "y": "illicit",
+      "score": "1.000",
+      "reasons": "local_53=-0.49 (+2.57); local_55=-0.47 (+1.24); local_90=-0.69 (+1.12)"
+    },
+    {
+      "case": "true alert",
+      "tx": 70335041,
+      "t": 35,
+      "y": "illicit",
+      "score": "1.000",
+      "reasons": "local_53=-0.49 (+2.68); local_55=-0.47 (+1.42); local_90=-0.69 (+1.15)"
+    },
+    {
+      "case": "missed illicit",
+      "tx": 45002057,
+      "t": 40,
+      "y": "illicit",
+      "score": "0.203",
+      "reasons": "local_53=-0.49 (+1.85); agg_70=-0.18 (+1.25); local_55=-0.47 (+0.95)"
+    },
+    {
+      "case": "missed illicit",
+      "tx": 29035758,
+      "t": 37,
+      "y": "illicit",
+      "score": "0.143",
+      "reasons": "local_53=-0.48 (+1.13); local_55=-0.46 (+0.69); local_47=-0.24 (+0.59)"
+    },
+    {
+      "case": "false alarm",
+      "tx": 105809538,
+      "t": 44,
+      "y": "licit",
+      "score": "1.000",
+      "reasons": "local_53=-0.49 (+2.34); local_55=-0.47 (+1.28); local_90=-0.69 (+1.17)"
+    }
+  ]
+}

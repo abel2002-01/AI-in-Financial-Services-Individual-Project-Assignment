@@ -1,0 +1,262 @@
+[
+  {
+    "test": "feature noise",
+    "level": 0.0,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.829242819843342,
+    "recall": 0.7331486611265005,
+    "precision": 0.9543269230769231,
+    "pr_auc": 0.8120890810407514
+  },
+  {
+    "test": "feature noise",
+    "level": 0.0,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6342003320420587,
+    "recall": 0.5290858725761773,
+    "precision": 0.7914364640883977,
+    "pr_auc": 0.6475032920062624
+  },
+  {
+    "test": "feature noise",
+    "level": 0.02,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.15619694397283532,
+    "recall": 0.08494921514312095,
+    "precision": 0.968421052631579,
+    "pr_auc": 0.6016296863607352
+  },
+  {
+    "test": "feature noise",
+    "level": 0.02,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6385809312638582,
+    "recall": 0.5318559556786704,
+    "precision": 0.7988904299583911,
+    "pr_auc": 0.6479364802539833
+  },
+  {
+    "test": "feature noise",
+    "level": 0.05,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.03623188405797101,
+    "recall": 0.018467220683287166,
+    "precision": 0.9523809523809523,
+    "pr_auc": 0.4682908609021407
+  },
+  {
+    "test": "feature noise",
+    "level": 0.05,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6339039204859194,
+    "recall": 0.5300092336103417,
+    "precision": 0.7884615384615384,
+    "pr_auc": 0.6464752876084295
+  },
+  {
+    "test": "feature noise",
+    "level": 0.1,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.0055147058823529415,
+    "recall": 0.002770083102493075,
+    "precision": 0.6,
+    "pr_auc": 0.3151987068330848
+  },
+  {
+    "test": "feature noise",
+    "level": 0.1,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6267995570321152,
+    "recall": 0.5226223453370268,
+    "precision": 0.7828492392807745,
+    "pr_auc": 0.64449069144844
+  },
+  {
+    "test": "feature noise",
+    "level": 0.3,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.003686635944700461,
+    "recall": 0.0018467220683287165,
+    "precision": 1.0,
+    "pr_auc": 0.21704427706905832
+  },
+  {
+    "test": "feature noise",
+    "level": 0.3,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.5723756906077349,
+    "recall": 0.47830101569713757,
+    "precision": 0.7125171939477304,
+    "pr_auc": 0.6043640521173242
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.0,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.829242819843342,
+    "recall": 0.7331486611265005,
+    "precision": 0.9543269230769231,
+    "pr_auc": 0.8120890810407514
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.0,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6342003320420587,
+    "recall": 0.5290858725761773,
+    "precision": 0.7914364640883977,
+    "pr_auc": 0.6475032920062624
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.25,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8236525379382521,
+    "recall": 0.7266851338873499,
+    "precision": 0.9504830917874396,
+    "pr_auc": 0.8049936556807529
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.25,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.634414513468939,
+    "recall": 0.5327793167128347,
+    "precision": 0.7839673913043478,
+    "pr_auc": 0.629427193311758
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.5,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8263852242744063,
+    "recall": 0.7229916897506925,
+    "precision": 0.9642857142857143,
+    "pr_auc": 0.8027119567254264
+  },
+  {
+    "test": "edge dropping",
+    "level": 0.5,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6399560922063666,
+    "recall": 0.5383194829178208,
+    "precision": 0.7889039242219216,
+    "pr_auc": 0.6199005714646193
+  },
+  {
+    "test": "edge dropping",
+    "level": 1.0,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8195488721804511,
+    "recall": 0.7045244690674054,
+    "precision": 0.9794608472400513,
+    "pr_auc": 0.7952378415969401
+  },
+  {
+    "test": "edge dropping",
+    "level": 1.0,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6771830985915493,
+    "recall": 0.5549399815327793,
+    "precision": 0.8684971098265896,
+    "pr_auc": 0.6886474181320552
+  },
+  {
+    "test": "camouflage",
+    "level": 0,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.829242819843342,
+    "recall": 0.7331486611265005,
+    "precision": 0.9543269230769231,
+    "pr_auc": 0.8120890810407514
+  },
+  {
+    "test": "camouflage",
+    "level": 0,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.6342003320420587,
+    "recall": 0.5290858725761773,
+    "precision": 0.7914364640883977,
+    "pr_auc": 0.6475032920062624
+  },
+  {
+    "test": "camouflage",
+    "level": 1,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8193786203264877,
+    "recall": 0.7183748845798708,
+    "precision": 0.9534313725490197,
+    "pr_auc": 0.8018501480578973
+  },
+  {
+    "test": "camouflage",
+    "level": 1,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.5567251461988304,
+    "recall": 0.43951985226223456,
+    "precision": 0.759170653907496,
+    "pr_auc": 0.573814157114177
+  },
+  {
+    "test": "camouflage",
+    "level": 3,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8195686480799579,
+    "recall": 0.7192982456140351,
+    "precision": 0.9523227383863081,
+    "pr_auc": 0.798804130971895
+  },
+  {
+    "test": "camouflage",
+    "level": 3,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.45835942391984974,
+    "recall": 0.3379501385041551,
+    "precision": 0.7120622568093385,
+    "pr_auc": 0.5009901803934871
+  },
+  {
+    "test": "camouflage",
+    "level": 5,
+    "model_label": "LightGBM (AF+G)",
+    "color": "#257de0",
+    "f1": 0.8201892744479495,
+    "recall": 0.7202216066481995,
+    "precision": 0.9523809523809523,
+    "pr_auc": 0.795789690799625
+  },
+  {
+    "test": "camouflage",
+    "level": 5,
+    "model_label": "GraphSAGE (AF)",
+    "color": "#f47230",
+    "f1": 0.4252068746021642,
+    "recall": 0.30840258541089566,
+    "precision": 0.6844262295081968,
+    "pr_auc": 0.4789647667133077
+  }
+]
