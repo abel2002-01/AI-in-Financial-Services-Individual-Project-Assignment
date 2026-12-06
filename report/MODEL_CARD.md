@@ -6,6 +6,7 @@
 - **Models:**
   - **LightGBM (AF+G)**: gradient-boosted trees on 165 dataset features plus 285 per-time-step graph features. This is the recommended model. Its tuned settings are 127 leaves, learning rate 0.05, feature fraction 0.3 and no class weighting, with 317–464 trees chosen by early stopping, depending on the seed.
   - **GraphSAGE (AF)**: a 2-layer graph neural network with mean aggregation, hidden size 128 and dropout 0.2, kept as the graph-native alternative.
+- **Developed by:** Abel Adissu Tsegaye (MSc, Addis Ababa University), for the course project *AI in Financial Services*, Project 3.
 - **Version / date:** 1.0, December 2026. Code: this repository (`amlgnn/`), seeds 0–4.
 - **Training:** steps 1–34 of the Elliptic dataset. Hyper-parameters, rounds or epochs, and the alert threshold were chosen on steps 25–34 (VAL) after fitting on steps 1–24.
 - **Output:** P(illicit) in [0, 1] per transaction, and an alert if P ≥ the VAL-chosen threshold. For LightGBM each alert comes with SHAP reason codes.

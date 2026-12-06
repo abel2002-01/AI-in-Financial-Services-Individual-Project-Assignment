@@ -4,6 +4,7 @@
 
 **Can a graph neural network detect illicit Bitcoin transactions better than a well-tuned<br>gradient-boosting model, when the evaluation respects time?**
 
+**Abel Adissu Tsegaye**<br>
 *Project 3 · AI in Financial Services (Selected Topics in AI, MSc) · Addis Ababa University · December 2026*
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
